@@ -1,0 +1,144 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Pyenv
+.python-version
+
+# =========================
+# Jupyter / IPython
+# =========================
+.ipynb_checkpoints/
+profile_default/
+ipython_config.py
+
+# =========================
+# Testing / coverage / type checkers
+# =========================
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.mypy_cache/
+.pyre/
+.ruff_cache/
+.tox/
+.nox/
+
+# =========================
+# Logs
+# =========================
+*.log
+logs/
+log/
+
+# =========================
+# OS / Editor
+# =========================
+.DS_Store
+Thumbs.db
+
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =========================
+# Data
+# =========================
+data/
+datasets/
+raw_data/
+processed_data/
+downloads/
+
+# Keep folder structure if needed
+!data/.gitkeep
+!datasets/.gitkeep
+
+# =========================
+# Model artifacts
+# =========================
+checkpoints/
+weights/
+models/*.pth
+models/*.pt
+models/*.ckpt
+*.pth
+*.pt
+*.ckpt
+*.onnx
+
+# =========================
+# Experiment outputs
+# =========================
+outputs/
+runs/
+wandb/
+mlruns/
+tensorboard/
+events.out.tfevents.*
+lightning_logs/
+
+# =========================
+# Reports / generated artifacts
+# =========================
+reports/generated/
+figures/generated/
+results/
+artifacts/
+
+# =========================
+# Temporary files
+# =========================
+tmp/
+temp/
+.cache/
+*.tmp
+
+# =========================
+# Environment / secrets
+# =========================
+.env
+.env.*
+secrets.yml
+secrets.yaml
+credentials.json
+service_account.json
+
+# =========================
+# CUDA / profiling / debug
+# =========================
+*.nsys-rep
+*.qdrep
+*.sqlite
+*.out
+
+# =========================
+# Mac / Linux trash
+# =========================
+.Trashes/
+.fseventsd/
+
+# =========================
+# Optional: ignore local configs
+# =========================
+configs/local.yaml
+configs/private.yaml
